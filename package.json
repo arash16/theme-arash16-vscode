@@ -1,0 +1,26 @@
+{
+  "name": "theme-arash16",
+  "displayName": "theme-arash16",
+  "description": "All pretty clean and minimal dark green themes",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Arash16 Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Arash16 Dark-color-theme.json"
+      },
+      {
+        "label": "Arash16 Darkest",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Arash16 Darkest-color-theme.json"
+      }
+    ]
+  }
+}
